@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local databases & runtime state
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets & environment files
+.env
+*.pem
+*.key
+
+# Supplied dataset & assignment archive (not redistributed)
+crash-report-categoriser/
+data/
+*.zip

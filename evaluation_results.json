@@ -1,0 +1,111 @@
+{
+  "held_out": {
+    "1. Root exception only": {
+      "time_ms": 71.17,
+      "actual_issues": 19,
+      "predicted_issues": 15,
+      "over_merged_groups": 2,
+      "split_issues": 0,
+      "pairwise_precision": 0.5775,
+      "pairwise_recall": 1.0,
+      "pairwise_f1": 0.7321,
+      "bcubed_f1": 0.8685,
+      "adjusted_rand_index": 0.6985
+    },
+    "2. Root exc + 1st app frame": {
+      "time_ms": 66.53,
+      "actual_issues": 19,
+      "predicted_issues": 18,
+      "over_merged_groups": 1,
+      "split_issues": 0,
+      "pairwise_precision": 0.9276,
+      "pairwise_recall": 1.0,
+      "pairwise_f1": 0.9624,
+      "bcubed_f1": 0.9701,
+      "adjusted_rand_index": 0.9587
+    },
+    "3. Exact normalized fingerprint": {
+      "time_ms": 66.51,
+      "actual_issues": 19,
+      "predicted_issues": 61,
+      "over_merged_groups": 0,
+      "split_issues": 9,
+      "pairwise_precision": 1.0,
+      "pairwise_recall": 0.6819,
+      "pairwise_f1": 0.8108,
+      "bcubed_f1": 0.775,
+      "adjusted_rand_index": 0.7963
+    },
+    "4. Hybrid IncrementalGrouper (frozen)": {
+      "time_ms": 506.28,
+      "actual_issues": 19,
+      "predicted_issues": 19,
+      "over_merged_groups": 1,
+      "split_issues": 1,
+      "pairwise_precision": 0.9275,
+      "pairwise_recall": 0.9988,
+      "pairwise_f1": 0.9618,
+      "bcubed_f1": 0.9669,
+      "adjusted_rand_index": 0.958
+    }
+  },
+  "full_sample_hybrid": {
+    "time_ms": 1352.72,
+    "actual_issues": 37,
+    "predicted_issues": 37,
+    "over_merged_groups": 1,
+    "split_issues": 1,
+    "pairwise_precision": 0.9816,
+    "pairwise_recall": 0.9997,
+    "pairwise_f1": 0.9906,
+    "bcubed_f1": 0.9873,
+    "adjusted_rand_index": 0.99
+  },
+  "shuffle_sensitivity": [
+    {
+      "seed": 101,
+      "predicted_issues": 37,
+      "over_merged_groups": 1,
+      "split_issues": 1,
+      "pairwise_f1": 0.9906,
+      "bcubed_f1": 0.9873,
+      "adjusted_rand_index": 0.99
+    },
+    {
+      "seed": 202,
+      "predicted_issues": 38,
+      "over_merged_groups": 1,
+      "split_issues": 2,
+      "pairwise_f1": 0.9818,
+      "bcubed_f1": 0.9765,
+      "adjusted_rand_index": 0.9807
+    },
+    {
+      "seed": 303,
+      "predicted_issues": 37,
+      "over_merged_groups": 1,
+      "split_issues": 1,
+      "pairwise_f1": 0.9906,
+      "bcubed_f1": 0.9873,
+      "adjusted_rand_index": 0.99
+    },
+    {
+      "seed": 404,
+      "predicted_issues": 37,
+      "over_merged_groups": 1,
+      "split_issues": 1,
+      "pairwise_f1": 0.9906,
+      "bcubed_f1": 0.9873,
+      "adjusted_rand_index": 0.99
+    },
+    {
+      "seed": 505,
+      "predicted_issues": 37,
+      "over_merged_groups": 1,
+      "split_issues": 1,
+      "pairwise_f1": 0.9906,
+      "bcubed_f1": 0.9873,
+      "adjusted_rand_index": 0.99
+    }
+  ]
+}
